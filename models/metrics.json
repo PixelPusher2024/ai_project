@@ -1,0 +1,26 @@
+[
+  {
+    "Model": "KNN",
+    "Accuracy": 0.7665,
+    "Precision": 0.562,
+    "Recall": 0.5455,
+    "F1": 0.5536,
+    "ROC-AUC": 0.7976
+  },
+  {
+    "Model": "Decision Tree",
+    "Accuracy": 0.7523,
+    "Precision": 0.5222,
+    "Recall": 0.7861,
+    "F1": 0.6275,
+    "ROC-AUC": 0.8359
+  },
+  {
+    "Model": "MLP",
+    "Accuracy": 0.7984,
+    "Precision": 0.6679,
+    "Recall": 0.4786,
+    "F1": 0.5576,
+    "ROC-AUC": 0.8391
+  }
+]
